@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(~/bin/gh auth *)",
+      "Read(//Users/hwj/bin/**)",
+      "Read(//Users/hwj/**)",
+      "Bash(export PATH=\"$HOME/bin:$PATH\")",
+      "Bash(gh auth *)"
+    ]
+  }
+}

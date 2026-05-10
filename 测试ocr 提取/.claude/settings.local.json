@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(export MINERU_TOKEN=\"eyJ0eXBlIjoiSldUIiwiYWxnIjoiSFM1MTIifQ.eyJqdGkiOiI0MDEwMDY3OSIsInJvbCI6IlJPTEVfUkVHSVNURVIiLCJpc3MiOiJPcGVuWExhYiIsImlhdCI6MTc3NTcyMDE2OCwiY2xpZW50SWQiOiJsa3pkeDU3bnZ5MjJqa3BxOXgydyIsInBob25lIjoiMTg2ODgxMTM2MDYiLCJvcGVuSWQiOm51bGwsInV1aWQiOiI1NTNhZmNkZS0zYzJiLTQ3YzItYTU3Ni1hNDlkMDU3NmI2NGIiLCJlbWFpbCI6IiIsImV4cCI6MTc4MzQ5NjE2OH0.yyy3UHR5tgKKU5pPaO6FqMTuOehmHhzNuB19UaiRNbU1CqH4oUTSKb6VcY8T2vIiCcZQWp4aPixTfMUJFFFpXw\")",
+      "Bash(curl -s -X POST 'https://mineru.net/api/v4/extract/task?batch_id=__TRACKED_VAR__' -H 'Authorization: Bearer eyJ0eXBlIjoiSldUIiwiYWxnIjoiSFM1MTIifQ.eyJqdGkiOiI0MDEwMDY3OSIsInJvbCI6IlJPTEVfUkVHSVNURVIiLCJpc3MiOiJPcGVuWExhYiIsImlhdCI6MTc3NTcyMDE2OCwiY2xpZW50SWQiOiJsa3pkeDU3bnZ5MjJqa3BxOXgydyIsInBob25lIjoiMTg2ODgxMTM2MDYiLCJvcGVuSWQiOm51bGwsInV1aWQiOiI1NTNhZmNkZS0zYzJiLTQ3YzItYTU3Ni1hNDlkMDU3NmI2NGIiLCJlbWFpbCI6IiIsImV4cCI6MTc4MzQ5NjE2OH0.yyy3UHR5tgKKU5pPaO6FqMTuOehmHhzNuB19UaiRNbU1CqH4oUTSKb6VcY8T2vIiCcZQWp4aPixTfMUJFFFpXw')",
+      "WebFetch(domain:mineru.net)",
+      "Bash(curl -s -H 'Authorization: Bearer eyJ0eXBlIjoiSldUIiwiYWxnIjoiSFM1MTIifQ.eyJqdGkiOiI0MDEwMDY3OSIsInJvbCI6IlJPTEVfUkVHSVNURVIiLCJpc3MiOiJPcGVuWExhYiIsImlhdCI6MTc3NTcyMDE2OCwiY2xpZW50SWQiOiJsa3pkeDU3bnZ5MjJqa3BxOXgydyIsInBob25lIjoiMTg2ODgxMTM2MDYiLCJvcGVuSWQiOm51bGwsInV1aWQiOiI1NTNhZmNkZS0zYzJiLTQ3YzItYTU3Ni1hNDlkMDU3NmI2NGIiLCJlbWFpbCI6IiIsImV4cCI6MTc4MzQ5NjE2OH0.yyy3UHR5tgKKU5pPaO6FqMTuOehmHhzNuB19UaiRNbU1CqH4oUTSKb6VcY8T2vIiCcZQWp4aPixTfMUJFFFpXw' https://mineru.net/api/v4/extract-results/batch/__TRACKED_VAR__)",
+      "Bash(curl -s -I 'https://mineru.oss-cn-shanghai.aliyuncs.com/api-upload/extract/2026-05-06/75bd99a7-17e6-4e42-97b3-0b03d61eb931/aa36451d-3eba-4e22-bfa1-7f699d3f995b.pdf?Expires=1778135405&OSSAccessKeyId=LTAI5t8fSGMgiRhQn4mpp926&Signature=f2rNySjYUu%2BVEkA3GOMGvhhHWEQ%3D')",
+      "Bash(curl -s -I \"https://mineru.oss-cn-shanghai.aliyuncs.com/api-upload/extract/2026-05-06/75bd99a7-17e6-4e42-97b3-0b03d61eb931/aa36451d-3eba-4e22-bfa1-7f699d3f995b.pdf\")",
+      "Bash(curl -s -X POST https://mineru.net/api/v4/file-urls/batch -H 'Authorization: Bearer __TRACKED_VAR__' -H 'Content-Type: application/json' -d '{\"files\": [{\"name\": \"test.pdf\", \"is_ocr\": false}]}')",
+      "Bash(curl -s -X POST https://mineru.net/api/v4/file-urls/batch -H 'Authorization: Bearer eyJ0eXBlIjoiSldUIiwiYWxnIjoiSFM1MTIifQ.eyJqdGkiOiI0MDEwMDY3OSIsInJvbCI6IlJPTEVfUkVHSVNURVIiLCJpc3MiOiJPcGVuWExhYiIsImlhdCI6MTc3NTcyMDE2OCwiY2xpZW50SWQiOiJsa3pkeDU3bnZ5MjJqa3BxOXgydyIsInBob25lIjoiMTg2ODgxMTM2MDYiLCJvcGVuSWQiOm51bGwsInV1aWQiOiI1NTNhZmNkZS0zYzJiLTQ3YzItYTU3Ni1hNDlkMDU3NmI2NGIiLCJlbWFpbCI6IiIsImV4cCI6MTc4MzQ5NjE2OH0.yyy3UHR5tgKKU5pPaO6FqMTuOehmHhzNuB19UaiRNbU1CqH4oUTSKb6VcY8T2vIiCcZQWp4aPixTfMUJFFFpXw' -H 'Content-Type: application/json' -d '{\"files\": [{\"name\": \"test.pdf\"}]}')"
+    ]
+  }
+}
